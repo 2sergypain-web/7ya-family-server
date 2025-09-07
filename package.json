@@ -1,0 +1,28 @@
+{
+  "name": "7ya-family-server",
+  "version": "1.0.0",
+  "description": "Сигнальный сервер для семейного чата с WebRTC",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "webrtc",
+    "signaling",
+    "family-chat",
+    "socket.io"
+  ],
+  "author": "Ваше Имя",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}
